@@ -10,7 +10,6 @@ author: Rvn0xsy
 - [三米前有蕉皮's blog](https://blog.kali-team.cn/)
 - [Key's blog](http://gh0st.cn/)
 - [Akkuman's blog](http://www.hacktech.cn/)
-- [Wolvez's blog](http://wolvez.club/)
 - [SYM01's blog](https://sym01.com/)
 - [Evi1cg's blog](https://evi1cg.me/)
 - [EndlessParadox](https://blog.endlessparadox.com/)
