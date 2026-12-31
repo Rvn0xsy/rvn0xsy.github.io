@@ -4,3 +4,6 @@ resources
 .hugo_build.lock
 .vscode
 .qwen/
+.omp/
+frontmatter.json
+.frontmatter/
